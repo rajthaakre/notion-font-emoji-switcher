@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NioType</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="preferences.js" defer></script>
+  <script src="text-fonts.js" defer></script>
+  <script src="emoji.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NioType</h1>
+      <label class="toggle">
+        <input id="enabled" type="checkbox" role="switch" aria-label="Enable font overrides" disabled>
+        <span aria-hidden="true"></span>
+      </label>
+    </header>
+    <p id="connection" role="status">Checking this tab.</p>
+    <section aria-labelledby="page-label">
+      <label id="page-label" for="page">Page Font</label>
+      <select id="page" disabled></select>
+      <p class="sample page-sample" id="page-sample">The quick brown fox</p>
+    </section>
+    <section aria-labelledby="code-label">
+      <label id="code-label" for="code">Code Font</label>
+      <select id="code" disabled></select>
+      <p class="sample code-sample" id="code-sample"><code>print("Hello World")</code></p>
+    </section>
+    <section class="emoji-card" aria-labelledby="emoji-title">
+      <div>
+        <label id="emoji-title" for="apple-emoji">Apple Emoji</label>
+        <p id="emoji-sample" aria-hidden="true">?? ? ??</p>
+        <p id="emoji-status" role="status" hidden></p>
+      </div>
+      <div class="toggle">
+        <input id="apple-emoji" type="checkbox" role="switch" disabled>
+        <span aria-hidden="true"></span>
+      </div>
+    </section>
+    <footer>
+      <p id="feedback" role="status">Settings are saved in this browser.</p>
+      <button id="reset" type="button" disabled>Reset</button>
+    </footer>
+  </main>
+</body>
+</html>

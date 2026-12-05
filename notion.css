@@ -1,0 +1,26 @@
+/* Notion's editor uses rich-text divs. Published pages can also use semantic
+   elements. Keep both inside the page canvas and skip code and equations. */
+html:is([data-notion-type-page], [data-notion-type-emoji]) .notion-page-title,
+html:is([data-notion-type-page], [data-notion-type-emoji])
+  :is(#main, .notion-page-content, .notion-page-title, .notion-page-view-header, .notion-page-block)
+  :is([data-content-editable-leaf], [contenteditable="true"], .notranslate, [role="heading"],
+      h1, h2, h3, h4, h5, h6, p, li, blockquote, td, th):not(
+        :is(.notion-page-content, .notion-page-view-header, .notion-code-block, .notion-code-block *, pre, pre *, code, code *,
+            .notion-equation-block, .notion-equation-block *, .katex, .katex *)) {
+  font-family: var(--notion-type-emoji,) var(--notion-type-page, var(--notion-type-native-page, system-ui)), system-ui !important;
+}
+
+/* Only the code surface and its text tokens need the code font. */
+html[data-notion-type-code] .notion-code-block
+  :is(pre, code, [data-content-editable-leaf], [contenteditable="true"], [spellcheck="false"].notranslate):not(
+    :is(.notion-caption, .notion-caption *)),
+html[data-notion-type-code] .notion-code-block :is(pre, code) *,
+html[data-notion-type-code] .notion-page-content :is(pre, code, pre *, code *) {
+  font-family: var(--notion-type-emoji,) var(--notion-type-code, monospace), monospace !important;
+}
+
+/* Notion also displays some Unicode emoji as dedicated inline elements. */
+html[data-notion-type-emoji] :is(.notion-emoji, .notion-page-icon-emoji, [data-emoji]):not(img, svg) {
+  font-family: var(--notion-type-emoji) "Apple Color Emoji", "Segoe UI Emoji", sans-serif !important;
+}
+

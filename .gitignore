@@ -1,0 +1,9 @@
+fonts/*
+!fonts/inter/
+!fonts/inter/**
+*.zip
+__pycache__/
+.env
+.env.*
+Thumbs.db
+.DS_Store

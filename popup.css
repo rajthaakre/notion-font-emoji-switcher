@@ -1,0 +1,114 @@
+:root {
+  color-scheme: dark;
+  --background: #101010;
+  --card: #212121;
+  --border: #474747;
+  --text: #f7f7f7;
+  --muted: #c3c3c3;
+  font-family: NotionTypeInter, Inter, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body {
+  width: 384px;
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+}
+main { padding: 24px; }
+header, .emoji-card, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+h1 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: -.045em;
+}
+#connection {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 4px 0 15px;
+  overflow-wrap: anywhere;
+}
+section {
+  padding: 19px 22px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--card);
+}
+section label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 17px;
+  font-weight: 550;
+}
+select, button { font: inherit; color: var(--text); }
+select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--background);
+  font-size: 14px;
+}
+.sample {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.code-sample { font-family: monospace; }
+.code-sample code { font: inherit; }
+.emoji-card { padding-block: 12px; }
+.emoji-card label { margin-bottom: 3px; }
+#emoji-sample {
+  margin: 0;
+  font-size: 16px;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+}
+#emoji-status, footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+#emoji-status { margin-top: 5px; }
+button {
+  padding: 5px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card);
+  font-size: 12px;
+}
+:is(select, button, .toggle input):enabled { cursor: pointer; }
+:is(select, button, .toggle input):disabled { opacity: .55; }
+:is(select, button, .toggle input):focus-visible { outline: 2px solid #ddd; outline-offset: 3px; }
+.toggle { display: grid; place-items: center; position: relative; flex: none; }
+.toggle input {
+  appearance: none;
+  width: 45px;
+  height: 25px;
+  margin: 0;
+  border: 1px solid #5b5b5b;
+  border-radius: 99px;
+  background: var(--card);
+}
+.toggle input:checked { background: #484848; }
+.toggle span {
+  position: absolute;
+  left: 3px;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #929292;
+  pointer-events: none;
+}
+.toggle input:checked + span { left: 23px; background: #f1f1f1; }
