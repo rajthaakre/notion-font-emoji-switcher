@@ -1,4 +1,4 @@
-# NioType
+# Notion Font & Emoji Switcher
 
 A browser extension that gives you independent control over page text, code, and supported emoji in the Notion web app. This is my first extension project. I built it to learn how a browser extension can change a live editor without rewriting the page.
 
@@ -38,6 +38,6 @@ Then reload the extension and refresh Notion. The script places the prepared fon
 
 ## Credits
 
-Built by [Raj Thakre](https://github.com/rajthaakre). Inter is provided by [The Inter Project Authors](https://github.com/rsms/inter) and ships with its [font license](fonts/inter/OFL.txt). The optional Apple emoji setup uses a compatible font format documented by [Samuel Ng's apple-emoji-ttf project](https://github.com/samuelngs/apple-emoji-ttf).
+Built by [Raj Thakre](https://github.com/rajthaakre). Inter is provided by [The Inter Project Authors](https://github.com/rsms/inter) and ships with its [font license](fonts/inter/OFL.txt). The optional Apple emoji setup uses a compatible font format documented by [Samuel Ng’s apple-emoji-ttf project](https://github.com/samuelngs/apple-emoji-ttf).
 
 An independent project for the Notion web app.
