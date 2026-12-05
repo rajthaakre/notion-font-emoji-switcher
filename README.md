@@ -2,6 +2,10 @@
 
 A browser extension that gives you independent control over page text, code, and supported emoji in the Notion web app. This is my first extension project. I built it to learn how a browser extension can change a live editor without rewriting the page.
 
+## Screenshot
+
+![Notion page showing SF Pro Display for page text, SF Mono for code, and Apple emoji](notion-font-emoji-switcher.png)
+
 ## Features
 
 - Choose separate fonts for page text and code blocks, or restore Notion's defaults.
