@@ -72,17 +72,29 @@
       if (font) {
         notionTypeTextFonts.load(settings[kind]);
         root.style.setProperty(property, font);
-      } else root.style.removeProperty(property);
+      } else {
+        root.style.removeProperty(property);
+      }
       root.toggleAttribute(attribute, Boolean(font));
     }
+    notionTypePageWidth.updateDefault(settings);
     updateEmoji(settings);
   }
 
   const ready = notionType.watchPreferences(applyPreferences);
   ready.catch(error => console.warn("Notion Type could not read preferences.", error));
   chrome.runtime.onMessage.addListener((message, sender, reply) => {
-    if (message?.type !== "notion-type:ping" || sender.id !== chrome.runtime.id) return;
-    ready.then(() => reply(true), () => reply(false));
-    return true;
+    if (sender.id !== chrome.runtime.id) return;
+    if (message?.type === "notion-type:ping") {
+      ready.then(() => reply(true), () => reply(false));
+      return true;
+    }
+    if (message?.type === "notion-type:width") {
+      reply({ id: notionTypePageWidth.pageId(), value: notionTypePageWidth.nativeState() });
+    }
+    if (message?.type === "notion-type:set-width" && typeof message.value === "boolean") {
+      notionTypePageWidth.setCurrent(message.value, message.id).then(reply, () => reply(null));
+      return true;
+    }
   });
 })();

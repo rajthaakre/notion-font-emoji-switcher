@@ -12,6 +12,7 @@ A browser extension that gives you independent control over page text, code, and
 - Apply font changes to titles, headings, and ordinary text.
 - Preview font choices in the extension popup before continuing to edit.
 - Switch to Apple-style emoji if you have prepared a compatible local font. Turning the switch off restores Notion's built-in emoji artwork.
+- Toggle Notion's Full width setting from the popup. New pages created through supported sidebar controls start wide. Turning Full width off on a page keeps it off when you reopen it.
 - Save preferences in the browser and reset them from the popup.
 
 ## Install on Brave or Chrome

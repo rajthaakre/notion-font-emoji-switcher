@@ -15,7 +15,7 @@
     <header>
       <h1>Notion Font &amp; Emoji Switcher</h1>
       <label class="toggle">
-        <input id="enabled" type="checkbox" role="switch" aria-label="Enable font overrides" disabled>
+        <input id="enabled" type="checkbox" role="switch" aria-label="Enable Notion Font &amp; Emoji Switcher" disabled>
         <span aria-hidden="true"></span>
       </label>
     </header>
@@ -30,7 +30,7 @@
       <select id="code" disabled></select>
       <p class="sample code-sample" id="code-sample"><code>print("Hello World")</code></p>
     </section>
-    <section class="emoji-card" aria-labelledby="emoji-title">
+    <section class="switch-card" aria-labelledby="emoji-title">
       <div>
         <label id="emoji-title" for="apple-emoji">Apple Emoji</label>
         <p id="emoji-sample" aria-hidden="true">😄 ✨ 👍</p>
@@ -38,6 +38,16 @@
       </div>
       <div class="toggle">
         <input id="apple-emoji" type="checkbox" role="switch" disabled>
+        <span aria-hidden="true"></span>
+      </div>
+    </section>
+    <section class="switch-card" aria-labelledby="current-width-title">
+      <div>
+        <label id="current-width-title" for="current-width">Full width</label>
+        <p id="current-width-status" role="status">Checking this page…</p>
+      </div>
+      <div class="toggle">
+        <input id="current-width" type="checkbox" role="switch" disabled>
         <span aria-hidden="true"></span>
       </div>
     </section>

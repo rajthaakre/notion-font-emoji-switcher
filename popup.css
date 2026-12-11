@@ -5,7 +5,7 @@
   --border: #474747;
   --text: #f7f7f7;
   --muted: #c3c3c3;
-  font-family: NotionTypeInter, Inter, system-ui, sans-serif;
+  font-family: NotionTypeSFProDisplay, "SF Pro Display", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -16,7 +16,7 @@ body {
   color: var(--text);
 }
 main { padding: 24px; }
-header, .emoji-card, footer {
+header, .switch-card, footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -67,20 +67,21 @@ select {
 }
 .code-sample { font-family: monospace; }
 .code-sample code { font: inherit; }
-.emoji-card { padding-block: 12px; }
-.emoji-card label { margin-bottom: 3px; }
+.switch-card { padding-block: 12px; }
+.switch-card label { margin-bottom: 0; }
+#emoji-title { margin-bottom: 3px; }
 #emoji-sample {
   margin: 0;
   font-size: 16px;
   font-family: "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
 }
-#emoji-status, footer p {
+#emoji-status, #current-width-status, footer p {
   margin: 0;
   color: var(--muted);
   font-size: 12px;
   line-height: 1.4;
 }
-#emoji-status { margin-top: 5px; }
+#emoji-status, #current-width-status { margin-top: 5px; }
 button {
   padding: 5px 10px;
   border: 1px solid var(--border);
